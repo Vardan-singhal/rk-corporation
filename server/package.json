@@ -1,0 +1,34 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "build": "echo \"No build step required for Node.js server\"",
+    "seed:admin": "node src/utils/seedAdmin.js",
+    "seed:legacy-gallery": "node src/utils/seedLegacyGallery.js",
+    "seed:categories": "node src/utils/seedCategories.js",
+    "seed:footer": "node src/utils/seedFooter.js",
+    "seed:contact": "node src/utils/seedContact.js",
+    "seed:jobs": "node src/utils/seedJobs.js",
+    "seed:legacy-blogs": "node src/utils/seedLegacyBlogs.js",
+    "seed:legacy-products": "node src/utils/seedLegacyProducts.js",
+    "seed:navbar-order": "node src/utils/seedNavbarOrder.js",
+    "seed:navbar-data": "node src/utils/seedNavbarData.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.0",
+    "multer": "^2.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
